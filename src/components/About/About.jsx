@@ -36,14 +36,14 @@ const About = () => {
             />
           </h3>
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            a full-stack developer with over 1 year of experience in building
+            A full-stack developer with over 1 year of experience in building
             scalable web applications. Skilled in both front-end and back-end
             development, I specialize in the MERN stack and other modern
             technologies to create seamless user experiences and efficient
             solutions.
           </p>
           <a
-            href="https://drive.google.com/file/d/1qhSM1eoJF-yh4T38Cm5YGSHWnXD3Ird6/view"
+            href="https://drive.google.com/file/d/1WQquoUFSj7VQURu1Ul39I3Nb8R7O9XvF/view"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"

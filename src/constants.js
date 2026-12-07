@@ -122,6 +122,30 @@ export const experiences = [
       "SQL",
     ],
   },
+{
+  id: 2,
+  img: weavesWeb,
+  role: "MERN Stack Developer Intern (Part-time)",
+  company: "Weavers Web",
+  date: "February 2026 - September 2026",
+  desc: "Internship focused on MERN stack development using React.js, Node.js, Express.js, and MongoDB. Took part in demo projects and some live projects. Practiced frontend development, REST API integration, CRUD operations, database management, and user authentication.",
+  skills: [
+    "ReactJS",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+    "REST APIs",
+    "JWT",
+    "Git",
+    "GitHub",
+    "Tailwind CSS",
+    "HTML",
+    "CSS"
+  ],
+}
+
 ];
 
 export const education = [
